@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "server": "international",
+  "league": "Conquerors of Wraeclast",
+  "sources": {
+    "poe_ninja_exchange": true,
+    "poe_ninja_stash": true,
+    "poe2scout": true,
+    "poe2way_bases": true,
+    "poe2way_uniques": true,
+    "poe2box": true,
+    "trade2_fill": false
+  },
+  "safety": {
+    "min_listings": 2
+  },
+  "cloud": {
+    "min_rows": 1500,
+    "min_ok_sources": 2,
+    "required_sources": ["poe2way_bases"],
+    "max_age_hours": 36,
+    "timeout": 30
+  }
+}
