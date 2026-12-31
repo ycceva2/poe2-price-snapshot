@@ -1,0 +1,101 @@
+{
+  "day": "2026-12-31",
+  "items": {
+    "aberrantsledge": {
+      "key": "aberrantsledge",
+      "display": "Aberrant Sledge",
+      "price_ex": 636.8,
+      "source": "trade2",
+      "sources": [
+        "trade2"
+      ],
+      "source_conflict": false,
+      "listings": 7,
+      "as_of": "2026-12-31",
+      "meta": {
+        "variant_agnostic": false,
+        "trade2_verified": true
+      }
+    },
+    "abyssalsignet": {
+      "key": "abyssalsignet",
+      "display": "Abyssal Signet",
+      "price_ex": 1.0,
+      "source": "trade2",
+      "sources": [
+        "trade2"
+      ],
+      "source_conflict": false,
+      "listings": 9,
+      "as_of": "2026-12-31",
+      "meta": {
+        "variant_agnostic": false,
+        "trade2_verified": true
+      }
+    },
+    "ancientruneofanimosity": {
+      "key": "ancientruneofanimosity",
+      "display": "Ancient Rune of Animosity",
+      "price_ex": 50.0,
+      "source": "trade2",
+      "sources": [
+        "trade2"
+      ],
+      "source_conflict": false,
+      "listings": 4,
+      "as_of": "2026-12-31",
+      "meta": {
+        "variant_agnostic": false,
+        "trade2_verified": true
+      }
+    },
+    "ancientruneofdecay": {
+      "key": "ancientruneofdecay",
+      "display": "Ancient Rune of Decay",
+      "price_ex": 8.0,
+      "source": "trade2",
+      "sources": [
+        "trade2"
+      ],
+      "source_conflict": false,
+      "listings": 8,
+      "as_of": "2026-12-31",
+      "meta": {
+        "variant_agnostic": false,
+        "trade2_verified": true
+      }
+    },
+    "ancientruneofdueling": {
+      "key": "ancientruneofdueling",
+      "display": "Ancient Rune of Dueling",
+      "price_ex": 6.0,
+      "source": "trade2",
+      "sources": [
+        "trade2"
+      ],
+      "source_conflict": false,
+      "listings": 3,
+      "as_of": "2026-12-31",
+      "meta": {
+        "variant_agnostic": false,
+        "trade2_verified": true
+      }
+    },
+    "ancientruneofprowess": {
+      "key": "ancientruneofprowess",
+      "display": "Ancient Rune of Prowess",
+      "price_ex": 2.0,
+      "source": "trade2",
+      "sources": [
+        "trade2"
+      ],
+      "source_conflict": false,
+      "listings": 9,
+      "as_of": "2026-12-31",
+      "meta": {
+        "variant_agnostic": false,
+        "trade2_verified": true
+      }
+    }
+  }
+}
