@@ -1,0 +1,1103 @@
+{
+  "generated_at": "2026-12-31T14:10:26+08:00",
+  "note": "fail-open 中剔除未确认传奇占位与正则片段后的待查目标；云端每日匿名查 trade2 一次",
+  "excluded": "未确认传奇 153 + regex_fragment 8 = 161（不可用于价格判定，保持 fail-open）",
+  "count": 219,
+  "targets": [
+    {
+      "base": "Aberrant Sledge",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Abyssal Signet",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Acrid Wand",
+      "category": "装备底子",
+      "reason": "no_price"
+    },
+    {
+      "base": "Aldur's Saga",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Amphora Relic",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Ancient Diluted Liquid Greed",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Ancient Diluted Liquid Guilt",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Ancient Diluted Liquid Ire",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Ancient Leggings",
+      "category": "装备底子",
+      "reason": "no_price"
+    },
+    {
+      "base": "Ancient Liquid Despair",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Ancient Rune of Animosity",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Ancient Rune of Decay",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Ancient Rune of Discovery",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Ancient Rune of Dueling",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Ancient Rune of Prowess",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Ancient Rune of the Horde",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Ancient Rune of the Titan",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Ancient Visor",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Anemic Flask",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Animus Exchange",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Animus Splinters",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Antidote Charm",
+      "category": "其他/特殊",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Arjun's Medal",
+      "category": "宝石",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Artificer's Shard",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Atziri's Call",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Atziri's Impatience",
+      "category": "宝石",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Banded Wombgift",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Barbed Spear",
+      "category": "暗金装备",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Bhatair's Vengeance",
+      "category": "宝石",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Bitter Dead",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Black Scythe Artifact",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Breath of Aldur",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Brimmed Helm",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Broken Circle Artifact",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Bronze Key",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Brutus' Brain",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Catha's Brilliance",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Cleansing Charm",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Coffer Relic",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Concussive Runes",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Conductive Runes",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Conscripted Instrument",
+      "category": "装备底子",
+      "reason": "no_price"
+    },
+    {
+      "base": "Covetous Blade",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Craiceann's Rune of Recovery",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Cursed Blade",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Detonate Living",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Diamond",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Djinn Barya",
+      "category": "地图/石板",
+      "reason": "no_price"
+    },
+    {
+      "base": "Dreamer's Knell",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Dyad Crossbow",
+      "category": "其他/特殊",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Emerald",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Emergent Instinct",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Enriched Bloodstone Amulet",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Enriched Crimson Amulet",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Essence of Alacrity",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Essence of Command",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Essence of Electricity",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Essence of Grounding",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Essence of Haste",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Essence of Ruin",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Essence of Sorcery",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Essence of Thawing",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Essence of the Infinite",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Eternal March",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Explosive Transmutation",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Featherweight Boots",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Fist of Kalguur",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Fragments of the Past",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Frostflame Nova",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Gargantuan Mana Flask",
+      "category": "其他/特殊",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Garment",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Glacial Fortress",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Gold",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Gold Key",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Grand Manchettes",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Grand Regalia",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Greater Essence of Enhancement",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Greater Essence of Seeking",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Greater Mind Rune",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Grim Pillars",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Guatelitzi's Ablation",
+      "category": "宝石",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Healing Runes",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Heartwood Shortbow",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Hollow Shell",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Idol of Alira",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Idol of Kraityn",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Idol of Silk",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Incense Relic",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Inscribed Ultimatum",
+      "category": "地图/石板",
+      "reason": "no_price"
+    },
+    {
+      "base": "Ire of Aldur",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Iron Crown",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Iron Cuirass",
+      "category": "暗金装备",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Kalguuran Forgehammer",
+      "category": "装备底子",
+      "reason": "no_price"
+    },
+    {
+      "base": "Laced Boots",
+      "category": "暗金装备",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Lady Hestra's Rune of Winter",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Lavish Wombgift",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Layered Gauntlets",
+      "category": "暗金装备",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Leather Vest",
+      "category": "暗金装备",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Leylines",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Maji Platemail",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Mark of Silas",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Medved's Crest of the Circle",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Olroth's Hubris",
+      "category": "宝石",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Omen of Corruption",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Omen of Homogenising Coronation",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Omen of Homogenising Exaltation",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Omen of Reinforcements",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Order Artifact",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Ornate Ringmail",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Ornate Wombgift",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Perching Staff",
+      "category": "装备底子",
+      "reason": "no_price"
+    },
+    {
+      "base": "Perfect Essence of Seeking",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Perfect Essence of Sorcery",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Permafrost Staff",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Petition Splinter",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Powered by Verisium",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Preserved Vertebrae",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Primal Markings",
+      "category": "装备底子",
+      "reason": "no_price"
+    },
+    {
+      "base": "Ratha's Assault",
+      "category": "宝石",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Ravenous Staff",
+      "category": "装备底子",
+      "reason": "no_price"
+    },
+    {
+      "base": "Reflecting Staff",
+      "category": "装备底子",
+      "reason": "no_price"
+    },
+    {
+      "base": "Refutation",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Regal Shard",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Remnants of Kalguur",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Repulsion",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Revelatory Wombgift",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Ring",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Rope Cuffs",
+      "category": "暗金装备",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Rotwood Oar",
+      "category": "装备底子",
+      "reason": "no_price"
+    },
+    {
+      "base": "Ruby",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Rune of Confrontation",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Rune of Consistency",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Rune of Culmination",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Rune of Vital Flame",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Runeforged Blades",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Runic Extraction",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Runic Fork",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Runic Infusion",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Runic Reprieve",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Runic Splinter",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Sacred Bloom",
+      "category": "地图/石板",
+      "reason": "no_price"
+    },
+    {
+      "base": "Sacrificial Regalia",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Sanguar Oil",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Sanguar Resin",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Sanguar Thread",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Sapphire",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Scouring Flame",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Seal Relic",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Shrouded Vest",
+      "category": "暗金装备",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Signet Wombgift",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Silk Robe",
+      "category": "暗金装备",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Silver Key",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Skyfall",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Starlit Ore",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Stitched Gloves",
+      "category": "暗金装备",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Stocky Mitts",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Straw Sandals",
+      "category": "暗金装备",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Sturdy Crossbow",
+      "category": "暗金装备",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Sun Artifact",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Tacati's Ire",
+      "category": "宝石",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Tapestry Relic",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Tawhoa's Tending",
+      "category": "宝石",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Tempered Mitts",
+      "category": "暗金装备",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Test of Strength Barya",
+      "category": "地图/石板",
+      "reason": "no_price"
+    },
+    {
+      "base": "Tethering Bands",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Thane Girt's Rune of Wildness",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Thane Leld's Rune of Spring",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Thane Myrk's Rune of Summer",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 1)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 10)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 11)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 12)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 13)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 14)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 16)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 17)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 18)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 19)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 2)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 20)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 3)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 4)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 5)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 6)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 7)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 8)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Thaumaturgic Flux (Level 9)",
+      "category": "通货/碎片/符文/精华",
+      "reason": "no_price"
+    },
+    {
+      "base": "Threaded Shoes",
+      "category": "暗金装备",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Time-Lost Emerald",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Time-Lost Ruby",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Time-Lost Sapphire",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Timeless Jewel",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Trickster's Shard",
+      "category": "宝石",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Triskelion Cascade",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Twisted Wand",
+      "category": "装备底子",
+      "reason": "no_price"
+    },
+    {
+      "base": "Two-Stone Ring",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Urn Relic",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Vaal Arcanist's Infuser",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Vaal Siphoner",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Vase Relic",
+      "category": "其他/特殊",
+      "reason": "no_price"
+    },
+    {
+      "base": "Venerable Starlit Ore",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Veridical Chain",
+      "category": "装备底子",
+      "reason": "no_price"
+    },
+    {
+      "base": "Verisium Manifestations",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Voltaic Barrier",
+      "category": "宝石",
+      "reason": "no_price"
+    },
+    {
+      "base": "Vruun's Aftermath",
+      "category": "宝石",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Vruun's Inevitability",
+      "category": "宝石",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Warding Quarterstaff",
+      "category": "装备底子",
+      "reason": "no_price"
+    },
+    {
+      "base": "Warding Rune of Armature",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Warding Rune of Courage",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Warding Rune of Disintegration",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Warding Rune of Equinox",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Warding Rune of Glancing",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Warding Rune of Hollowing",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Warding Rune of Protection",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Warding Rune of Symbiosis",
+      "category": "通货/碎片/符文/精华",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Winged Dagger",
+      "category": "暗金装备",
+      "reason": "no_price"
+    },
+    {
+      "base": "Winged Spear",
+      "category": "暗金装备",
+      "reason": "low_listings"
+    },
+    {
+      "base": "Xibaqua's Rending",
+      "category": "宝石",
+      "reason": "source_conflict"
+    },
+    {
+      "base": "Zarokh's Revolt",
+      "category": "宝石",
+      "reason": "source_conflict"
+    }
+  ]
+}

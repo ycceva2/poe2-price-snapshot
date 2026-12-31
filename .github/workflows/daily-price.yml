@@ -22,9 +22,14 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: 在线采集六源物价
-        # 不带 --offline：直接请求 poe.ninja / poe2scout / poe2way / poe2box
+      - name: 在线采集六源物价并合并当日 trade2 补洞价
+        # 不带 --offline；collect() 会自动合并当日 data/trade2_prices.json，不再重复请求 trade2
         run: python collector.py --config config.cloud.json --out data/prices.json --slim
+
+      - name: 拉取持续更新的在线参考过滤器共识（自动剔除停更源）
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python reference_check.py --config config.cloud.json --out data/reference_filters.json
 
       - name: 快照闸门校验（失败则不提交，保留云端上一版）
         run: python cloud_sync.py --check data/prices.json --config config.cloud.json
@@ -33,11 +38,11 @@ jobs:
         run: |
           git config user.name "poe2-price-bot"
           git config user.email "poe2-price-bot@users.noreply.github.com"
-          git add data/prices.json
+          git add data/prices.json data/reference_filters.json
           if git diff --cached --quiet; then
             echo "No snapshot change"
           else
-            git commit -m "chore: daily price snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+            git commit -m "chore: daily price snapshot + reference filters $(date -u +%Y-%m-%dT%H:%MZ)"
             git push
           fi
 
@@ -45,5 +50,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: poe2-prices-${{ github.run_id }}
-          path: data/prices.json
+          path: |
+            data/prices.json
+            data/reference_filters.json
           retention-days: 14

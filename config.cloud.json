@@ -9,15 +9,36 @@
     "poe2way_bases": true,
     "poe2way_uniques": true,
     "poe2box": true,
-    "trade2_fill": false
+    "trade2_fill": true
   },
   "safety": {
     "min_listings": 2
   },
+  "trade2_fill": {
+    "max_queries_per_run": 240,
+    "listings_per_query": 10,
+    "min_listings": 3,
+    "percentile": 0.25,
+    "rate_bucket_seconds": 12.0,
+    "pause_on_429": true,
+    "max_consecutive_429": 3,
+    "retry_after_cap_seconds": 600
+  },
+  "reference_check": {
+    "enabled": true,
+    "min_show_votes": 3,
+    "min_show_families": 2,
+    "min_ok_sources": 5,
+    "stale_days": 180,
+    "include_stale": false,
+    "block_on_risk": true
+  },
   "cloud": {
     "min_rows": 1500,
     "min_ok_sources": 2,
-    "required_sources": ["poe2way_bases"],
+    "required_sources": [
+      "poe2way_bases"
+    ],
     "max_age_hours": 36,
     "timeout": 30
   }

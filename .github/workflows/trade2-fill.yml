@@ -1,0 +1,49 @@
+name: POE2 每日官网 trade2 匿名补洞
+
+# 北京时间 19:00 = UTC 11:00 启动，约 41 分钟完成（19:41），
+# 紧接 20:17 六源日更与 20:30 本机拉取，保证价格新鲜；不依赖 GGG 账号登录。
+# 限流实测（2026-12-31 X-Rate-Limit-Ip）：5/10s, 15/60s, 30/300s, 300/6h。
+# 203 个合法目标 × 12s ≈ 41min，短窗 30/300s 留 20% 余量，6h 总量 203 < 300，
+# 并按响应头 X-Rate-Limit-Ip-State 动态降速，连续 429 熔断。
+on:
+  schedule:
+    - cron: '0 11 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  trade2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 匿名查询官网 trade2 公开挂单（严格节流，连续 429 熔断）
+        run: python collector.py --config config.cloud.json --trade2-only
+
+      - name: 提交当日补洞价格供六源快照合并
+        run: |
+          git config user.name "poe2-price-bot"
+          git config user.email "poe2-price-bot@users.noreply.github.com"
+          git add data/trade2_prices.json data/trade2_queue.json
+          if git diff --cached --quiet; then
+            echo "No trade2 price change"
+          else
+            git commit -m "chore: trade2 anonymous fill $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+
+      - name: 留存补洞队列与结果
+        uses: actions/upload-artifact@v4
+        with:
+          name: poe2-trade2-${{ github.run_id }}
+          path: |
+            data/trade2_prices.json
+            data/trade2_queue.json
+          retention-days: 14

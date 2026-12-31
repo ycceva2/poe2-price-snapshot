@@ -141,6 +141,27 @@ def pull(cfg_path: Path, dry_run: bool = False) -> dict:
                 if not dry_run:
                     atomic_write(DATA / "prices.json", raw.decode("utf-8"))
                     status["written"] = True
+                    # 一并拉取云端参考过滤器共识快照；失败保留本地上一版，不影响价格链路
+                    ref_url = url.replace("/contents/data/prices.json",
+                                          "/contents/data/reference_filters.json")
+                    if ref_url != url:
+                        try:
+                            ref_raw = fetch_bytes(ref_url, timeout, token)
+                            if "api.github.com" in ref_url and "/contents/" in ref_url:
+                                ref_raw = decode_github_contents(ref_raw, token, timeout)
+                            ref_doc = json.loads(ref_raw.decode("utf-8"))
+                            if isinstance(ref_doc, dict) and ref_doc.get("verdicts"):
+                                # 纯在线参考快照：云端每日更新，本地直接采用，不再叠加本机文件
+                                atomic_write(DATA / "reference_filters.json",
+                                             json.dumps(ref_doc, ensure_ascii=False, separators=(",", ":")))
+                                status["reference_ok_sources"] = sum(
+                                    1 for v in (ref_doc.get("sources") or {}).values()
+                                    if v.get("ok") and not v.get("stale"))
+                                status["reference_families"] = len({
+                                    v.get("family") for v in (ref_doc.get("sources") or {}).values()
+                                    if v.get("ok") and not v.get("stale")})
+                        except Exception:
+                            pass
             else:
                 status["reasons"] = reasons
         except Exception as e:
