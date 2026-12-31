@@ -493,15 +493,34 @@ def collect(cfg: dict, offline: bool = False) -> dict:
     return snap
 
 
+def slim_snapshot(snap: dict) -> dict:
+    """只保留引擎与面板必需字段，把云端快照压到 1MB 以内（适配 GitHub Contents API）。"""
+    keep = {"key", "display", "price_ex", "source", "listings", "as_of",
+            "source_conflict", "aliases", "variants", "meta"}
+    items = {}
+    for k, v in snap.get("items", {}).items():
+        nv = {ik: iv for ik, iv in v.items() if ik in keep}
+        m = nv.get("meta") or {}
+        nv["meta"] = {kk: vv for kk, vv in m.items() if kk == "variant_agnostic"}
+        items[k] = nv
+    out = dict(snap)
+    out["items"] = items
+    out["slim"] = True
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true", help="使用 probe/ 已采集数据快速构建快照")
     ap.add_argument("--config", default=str(ROOT / "config.json"))
     ap.add_argument("--out", default=str(DATA / "prices.json"))
+    ap.add_argument("--slim", action="store_true", help="输出精简快照（<1MB，适配 GitHub Contents API）")
     args = ap.parse_args()
     cfg = load_json_file(Path(args.config))
     snap = collect(cfg, offline=args.offline)
-    atomic_write(Path(args.out), json.dumps(snap, ensure_ascii=False))
+    if args.slim:
+        snap = slim_snapshot(snap)
+    atomic_write(Path(args.out), json.dumps(snap, ensure_ascii=False, separators=(",", ":")))
     print(f"saved {args.out}: {snap['count']} priced items, {len(snap['sources'])} sources")
     for k, v in snap["sources"].items():
         print(f"  {k:24s} ok={v['ok']} rows={v['rows']} {v.get('note','')[:70]}")

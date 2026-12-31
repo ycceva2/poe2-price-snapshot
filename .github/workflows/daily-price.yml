@@ -24,7 +24,7 @@ jobs:
 
       - name: 在线采集六源物价
         # 不带 --offline：直接请求 poe.ninja / poe2scout / poe2way / poe2box
-        run: python collector.py --config config.cloud.json --out data/prices.json
+        run: python collector.py --config config.cloud.json --out data/prices.json --slim
 
       - name: 快照闸门校验（失败则不提交，保留云端上一版）
         run: python cloud_sync.py --check data/prices.json --config config.cloud.json

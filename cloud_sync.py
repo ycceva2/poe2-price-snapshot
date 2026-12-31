@@ -67,10 +67,47 @@ def validate_snapshot(snap: dict, cfg: dict) -> tuple[bool, list[str]]:
     return (not reasons), reasons
 
 
-def fetch_bytes(url: str, timeout: int = 30) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json,text/plain"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+def fetch_bytes(url: str, timeout: int = 30, token: str = "", retries: int = 2) -> bytes:
+    headers = {"User-Agent": UA, "Accept": "application/json,text/plain"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=headers)
+    import time
+    last = None
+    for i in range(retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except Exception as e:
+            last = e
+            if i < retries:
+                time.sleep(1.0 * (i + 1))
+    raise last
+
+
+def decode_github_contents(raw: bytes, token: str = "", timeout: int = 30) -> bytes:
+    """api.github.com /contents/... 返回 base64 content；>1MB 时回退到 Git Blob API。"""
+    import base64
+    obj = json.loads(raw.decode("utf-8"))
+    if obj.get("encoding") == "base64" and obj.get("content"):
+        return base64.b64decode(obj["content"])
+    blob_url = obj.get("git_url") or ""
+    if "/git/blobs/" not in blob_url and "/git/blobs/" in (obj.get("url") or ""):
+        blob_url = obj["url"]
+    if "/git/blobs/" in blob_url:
+        b = json.loads(fetch_bytes(blob_url, timeout, token).decode("utf-8"))
+        return base64.b64decode(b["content"])
+    raise ValueError("GitHub Contents 响应无 content 且无 blob url（文件可能过大）")
+
+
+def load_deploy_token() -> str:
+    p = ROOT / "cloud_deploy.json"
+    if not p.exists():
+        return ""
+    try:
+        return str(json.loads(p.read_text(encoding="utf-8")).get("token") or "").strip()
+    except Exception:
+        return ""
 
 
 def pull(cfg_path: Path, dry_run: bool = False) -> dict:
@@ -78,16 +115,19 @@ def pull(cfg_path: Path, dry_run: bool = False) -> dict:
     cloud = cfg.get("cloud", {})
     url = str(cloud.get("prices_url") or "").strip()
     timeout = int(cloud.get("timeout", 30))
+    token = str(cloud.get("token") or "").strip() or load_deploy_token()
     status = {"at": now_iso(), "url": url, "ok": False, "reasons": [], "downloaded": False}
 
     if not url or "<YOUR_" in url:
-        status["reasons"] = ["未配置 cloud.prices_url（云端仓库 raw 链接）"]
+        status["reasons"] = ["未配置 cloud.prices_url（云端仓库 raw 或 API 链接）"]
     else:
         try:
-            raw = fetch_bytes(url, timeout)
+            raw = fetch_bytes(url, timeout, token)
+            if "api.github.com" in url and "/contents/" in url:
+                raw = decode_github_contents(raw, token, timeout)
             sha_url = str(cloud.get("sha256_url") or "").strip()
             if sha_url:
-                want = fetch_bytes(sha_url, timeout).decode("utf-8").strip().split()[0].lower()
+                want = fetch_bytes(sha_url, timeout, token).decode("utf-8").strip().split()[0].lower()
                 got = hashlib.sha256(raw).hexdigest()
                 if want != got:
                     raise ValueError(f"SHA256 不匹配: expected {want[:12]}, got {got[:12]}")
