@@ -1,17 +1,17 @@
 {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "items": {
     "aberrantsledge": {
       "key": "aberrantsledge",
       "display": "Aberrant Sledge",
-      "price_ex": 636.8,
+      "price_ex": 1674.5,
       "source": "trade2",
       "sources": [
         "trade2"
       ],
       "source_conflict": false,
-      "listings": 7,
-      "as_of": "2026-12-31",
+      "listings": 6,
+      "as_of": "2027-01-01",
       "meta": {
         "variant_agnostic": false,
         "trade2_verified": true
@@ -26,8 +26,8 @@
         "trade2"
       ],
       "source_conflict": false,
-      "listings": 9,
-      "as_of": "2026-12-31",
+      "listings": 8,
+      "as_of": "2027-01-01",
       "meta": {
         "variant_agnostic": false,
         "trade2_verified": true
@@ -36,14 +36,14 @@
     "ancientruneofanimosity": {
       "key": "ancientruneofanimosity",
       "display": "Ancient Rune of Animosity",
-      "price_ex": 50.0,
+      "price_ex": 5.0,
       "source": "trade2",
       "sources": [
         "trade2"
       ],
       "source_conflict": false,
-      "listings": 4,
-      "as_of": "2026-12-31",
+      "listings": 5,
+      "as_of": "2027-01-01",
       "meta": {
         "variant_agnostic": false,
         "trade2_verified": true
@@ -52,14 +52,14 @@
     "ancientruneofdecay": {
       "key": "ancientruneofdecay",
       "display": "Ancient Rune of Decay",
-      "price_ex": 8.0,
+      "price_ex": 7.0,
       "source": "trade2",
       "sources": [
         "trade2"
       ],
       "source_conflict": false,
-      "listings": 8,
-      "as_of": "2026-12-31",
+      "listings": 5,
+      "as_of": "2027-01-01",
       "meta": {
         "variant_agnostic": false,
         "trade2_verified": true
@@ -84,14 +84,94 @@
     "ancientruneofprowess": {
       "key": "ancientruneofprowess",
       "display": "Ancient Rune of Prowess",
-      "price_ex": 2.0,
+      "price_ex": 1.0,
       "source": "trade2",
       "sources": [
         "trade2"
       ],
       "source_conflict": false,
-      "listings": 9,
-      "as_of": "2026-12-31",
+      "listings": 7,
+      "as_of": "2027-01-01",
+      "meta": {
+        "variant_agnostic": false,
+        "trade2_verified": true
+      }
+    },
+    "ancientdilutedliquidgreed": {
+      "key": "ancientdilutedliquidgreed",
+      "display": "Ancient Diluted Liquid Greed",
+      "price_ex": 1.0,
+      "source": "trade2",
+      "sources": [
+        "trade2"
+      ],
+      "source_conflict": false,
+      "listings": 3,
+      "as_of": "2027-01-01",
+      "meta": {
+        "variant_agnostic": false,
+        "trade2_verified": true
+      }
+    },
+    "ancientdilutedliquidguilt": {
+      "key": "ancientdilutedliquidguilt",
+      "display": "Ancient Diluted Liquid Guilt",
+      "price_ex": 50.0,
+      "source": "trade2",
+      "sources": [
+        "trade2"
+      ],
+      "source_conflict": false,
+      "listings": 3,
+      "as_of": "2027-01-01",
+      "meta": {
+        "variant_agnostic": false,
+        "trade2_verified": true
+      }
+    },
+    "ancientdilutedliquidire": {
+      "key": "ancientdilutedliquidire",
+      "display": "Ancient Diluted Liquid Ire",
+      "price_ex": 50.0,
+      "source": "trade2",
+      "sources": [
+        "trade2"
+      ],
+      "source_conflict": false,
+      "listings": 4,
+      "as_of": "2027-01-01",
+      "meta": {
+        "variant_agnostic": false,
+        "trade2_verified": true
+      }
+    },
+    "ancientliquiddespair": {
+      "key": "ancientliquiddespair",
+      "display": "Ancient Liquid Despair",
+      "price_ex": 50.0,
+      "source": "trade2",
+      "sources": [
+        "trade2"
+      ],
+      "source_conflict": false,
+      "listings": 4,
+      "as_of": "2027-01-01",
+      "meta": {
+        "variant_agnostic": false,
+        "trade2_verified": true
+      }
+    },
+    "ancientruneofdiscovery": {
+      "key": "ancientruneofdiscovery",
+      "display": "Ancient Rune of Discovery",
+      "price_ex": 12.0,
+      "source": "trade2",
+      "sources": [
+        "trade2"
+      ],
+      "source_conflict": false,
+      "listings": 4,
+      "as_of": "2027-01-01",
       "meta": {
         "variant_agnostic": false,
         "trade2_verified": true

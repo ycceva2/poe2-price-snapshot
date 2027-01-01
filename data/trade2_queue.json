@@ -1,15 +1,15 @@
 {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "done": {
     "Aberrant Sledge": {
       "ok": true,
-      "listings": 23,
-      "price_ex": 636.8,
+      "listings": 10,
+      "price_ex": 1674.5,
       "applied": true
     },
     "Abyssal Signet": {
       "ok": true,
-      "listings": 7750,
+      "listings": 8572,
       "price_ex": 1.0,
       "applied": true
     },
@@ -30,57 +30,61 @@
     },
     "Ancient Diluted Liquid Greed": {
       "ok": true,
-      "listings": 1,
-      "price_ex": null
+      "listings": 1066,
+      "price_ex": 1.0,
+      "applied": true
     },
     "Ancient Diluted Liquid Guilt": {
       "ok": true,
-      "listings": 2,
-      "price_ex": null
+      "listings": 1209,
+      "price_ex": 50.0,
+      "applied": true
     },
     "Ancient Diluted Liquid Ire": {
       "ok": true,
-      "listings": 2,
-      "price_ex": null
+      "listings": 1293,
+      "price_ex": 50.0,
+      "applied": true
     },
     "Ancient Leggings": {
       "ok": true,
-      "listings": 326,
+      "listings": 398,
       "price_ex": 1.0,
       "applied": false
     },
     "Ancient Liquid Despair": {
       "ok": true,
-      "listings": 1,
-      "price_ex": null
+      "listings": 832,
+      "price_ex": 50.0,
+      "applied": true
     },
     "Ancient Rune of Animosity": {
       "ok": true,
-      "listings": 260,
-      "price_ex": 50.0,
+      "listings": 303,
+      "price_ex": 5.0,
       "applied": true
     },
     "Ancient Rune of Decay": {
       "ok": true,
-      "listings": 730,
-      "price_ex": 8.0,
+      "listings": 881,
+      "price_ex": 7.0,
       "applied": true
     },
     "Ancient Rune of Discovery": {
       "ok": true,
-      "listings": 2,
-      "price_ex": null
+      "listings": 576,
+      "price_ex": 12.0,
+      "applied": true
     },
     "Ancient Rune of Dueling": {
       "ok": true,
-      "listings": 651,
-      "price_ex": 6.0,
-      "applied": true
+      "listings": 2,
+      "price_ex": null
     },
     "Ancient Rune of Prowess": {
       "ok": true,
-      "listings": 1218,
-      "price_ex": 2.0,
+      "listings": 1497,
+      "price_ex": 1.0,
       "applied": true
     }
   },
